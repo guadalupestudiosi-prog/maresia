@@ -1,0 +1,76 @@
+:root{
+  --bg: #fffefb;
+  --text: #1c1c1c;
+  --muted: #6b6b6b;
+  --accent: #e7c64b;
+  --card: #b5cfdd;
+}
+
+body{
+  margin:0;
+  background:var(--bg);
+  font-family:"Inter", sans-serif;
+  color:var(--text);
+}
+
+.container{
+  padding:16px;
+  max-width:750px;
+  margin:0 auto;
+}
+
+.site-header{
+  text-align:center;
+  padding:30px 16px 10px;
+}
+
+.logo{
+  font-family:"Playfair Display", serif;
+  font-size:26px;
+  letter-spacing:4px;
+  margin:0;
+}
+
+.tag{
+  margin:4px 0 0;
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* BLOQUES */
+.block{
+  background:var(--card);
+  padding:16px;
+  border-radius:14px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.05);
+  margin-bottom:18px;
+}
+
+h2{
+  font-family:"Playfair Display", serif;
+  font-size:22px;
+  margin:0 0 12px;
+}
+
+h3{
+  margin-top:18px;
+  font-size:18px;
+  font-family:"Playfair Display", serif;
+}
+
+ul{
+  padding-left:20px;
+  margin:0;
+}
+
+li{
+  margin-bottom:6px;
+  line-height:1.4;
+}
+
+.site-footer{
+  text-align:center;
+  padding:30px 0 50px;
+  color:var(--muted);
+  font-size:14px;
+}
